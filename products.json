@@ -1,0 +1,51 @@
+[
+  {
+    "id": "p1",
+    "name": "Wireless Headphones",
+    "price": 1999,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+  },
+  {
+    "id": "p2",
+    "name": "Smart Watch",
+    "price": 2499,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+  },
+  {
+    "id": "p4",
+    "name": "Women's Handbag",
+    "price": 1599,
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500"
+  },
+  {
+    "id": "p5",
+    "name": "Running Shoes",
+    "price": 2999,
+    "category": "Footwear",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+  },
+  {
+    "id": "p6",
+    "name": "Sunglasses",
+    "price": 999,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500"
+  },
+  {
+    "id": "p7",
+    "name": "Laptop",
+    "price": 45999,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500"
+  },
+  {
+    "id": "p8",
+    "name": "Denim Jacket",
+    "price": 2199,
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=500"
+  }
+]

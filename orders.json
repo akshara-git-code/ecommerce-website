@@ -1,0 +1,21 @@
+[
+  {
+    "id": "order-1796314273303",
+    "customerName": "gdhiofjgdo",
+    "customerEmail": "sfnxdr@gmail.com",
+    "customerPhone": "0987654321",
+    "customerAddress": "fit6joojkmnhg",
+    "paymentMethod": "Cash on Delivery",
+    "items": [
+      {
+        "productId": "p8",
+        "name": "Denim Jacket",
+        "price": 2199,
+        "quantity": 1
+      }
+    ],
+    "total": 2199,
+    "status": "Placed",
+    "createdAt": "2026-12-03T16:11:13.304Z"
+  }
+]
