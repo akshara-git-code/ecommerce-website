@@ -69,3 +69,16 @@ ecommerce-website/
 └── README.md
 
 
+Project Screenshots
+
+Homepage
+![ShopEase Homepage](screenshots/homepage.png)
+
+Shopping Cart
+![Shopping Cart](screenshots/cart.png)
+
+Admin Login
+![Admin Login](screenshots/admin-login.png)
+
+Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
