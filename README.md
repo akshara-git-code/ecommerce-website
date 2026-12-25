@@ -1,5 +1,5 @@
 # 🛍️ ShopEase — Full-Stack E-Commerce Website
-
+🌐 **Live Demo:** [View ShopEase](https://ecommerce-website-luip.onrender.com)
 A full-stack e-commerce web application built with **HTML, CSS, JavaScript, Node.js and Express.js**.
 
 ShopEase provides an online shopping experience with product browsing, search, filtering, shopping cart, wishlist, checkout and order management. It also includes an admin dashboard for managing products and monitoring customer orders.
