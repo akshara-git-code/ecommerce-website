@@ -112,6 +112,8 @@ cd ecommerce-website
 
 ```bash
 npm install
+cp .env.example .env
+Open the .env file and replace the placeholder values with your own admin credentials and a strong session secret. Never upload your .env file to GitHub.
 ```
 
 ### 4. Start the server
