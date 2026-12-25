@@ -1,12 +1,30 @@
-ShopEase – Full-Stack E-Commerce Website
+# 🛍️ ShopEase — Full-Stack E-Commerce Website
 
-ShopEase is a full-stack e-commerce web application built using HTML, CSS, JavaScript, Node.js and Express.js.
+A full-stack e-commerce web application built with **HTML, CSS, JavaScript, Node.js and Express.js**.
 
-The application allows customers to browse products, search and filter items, manage their shopping cart and wishlist, and place orders. It also includes an admin dashboard for managing products and viewing customer orders.
+ShopEase provides an online shopping experience with product browsing, search, filtering, shopping cart, wishlist, checkout and order management. It also includes an admin dashboard for managing products and monitoring customer orders.
 
- Features
+---
 
- Customer Features
+## 📸 Project Screenshots
+
+### 🏠 Homepage
+![ShopEase Homepage](homepage.png)
+
+### 🛒 Shopping Cart
+![Shopping Cart](cart.png)
+
+### 🔐 Admin Login
+![Admin Login](admin-login.png)
+
+### 📊 Admin Dashboard
+![Admin Dashboard](admin-dashboard.png)
+
+---
+
+## ✨ Features
+
+### 👤 Customer Features
 - Browse available products
 - Search products by name
 - Filter products by category
@@ -15,10 +33,10 @@ The application allows customers to browse products, search and filter items, ma
 - Update product quantities
 - Add and remove wishlist items
 - Checkout with customer details
-- Place orders using Cash on Delivery or demo online payment
+- Cash on Delivery and demo online payment options
 - View order history
 
- Admin Features
+### 🛠️ Admin Features
 - Admin login and logout
 - Protected admin dashboard
 - Add new products
@@ -27,58 +45,119 @@ The application allows customers to browse products, search and filter items, ma
 - View customer orders
 - View total products, orders and sales
 
-Technologies Used
+---
 
-Frontend
-- HTML5
-- CSS3
-- JavaScript
+## 💻 Technologies Used
 
-Backend
-- Node.js
-- Express.js
-- Express Session
-- bcryptjs
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Frontend functionality |
+| Node.js | Backend runtime |
+| Express.js | Server and API handling |
+| Express Session | Session management |
+| bcryptjs | Password hashing |
+| JSON Files | Product and order storage |
+| Browser Local Storage | Client-side data storage |
 
-Storage
-- JSON files
-- Browser Local Storage
+---
 
- Project Structure
+## 📂 Project Structure
 
-
+```text
 ecommerce-website/
 │
-├── data/
-│   ├── products.json
-│   └── orders.json
+├── admin-login.html
+├── admin.html
+├── admin.css
+├── admin.js
 │
 ├── index.html
 ├── style.css
 ├── script.js
 │
-├── admin.html
-├── admin.css
-├── admin.js
-├── admin-login.html
-│
 ├── server.js
+├── products.json
+├── orders.json
+│
+├── homepage.png
+├── cart.png
+├── admin-login.png
+├── admin-dashboard.png
+│
 ├── package.json
 ├── package-lock.json
 ├── .gitignore
 └── README.md
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/akshara-git-code/ecommerce-website.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd ecommerce-website
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the server
+
+```bash
+node server.js
+```
+
+### 5. Open the application
+
+Visit the local URL configured by the Express server in your browser.
+
+---
+
+## 🔐 Security & Payment Notes
+
+- Admin authentication uses password hashing with bcryptjs.
+- Express sessions are used for session management.
+- Online payment functionality is a demonstration and does not represent a real payment gateway.
+- Product and order data are stored in JSON files.
+
+**Note:** This project is intended as a learning and portfolio application. Production deployment would require additional security hardening, persistent database storage and real payment gateway integration.
+
+---
+
+## 🚀 Future Improvements
+
+- [ ] Integrate MongoDB or another production database
+- [ ] Integrate a real payment gateway
+- [ ] Add product reviews and ratings
+- [ ] Improve authentication and authorization
+- [ ] Deploy the application online
+- [ ] Add automated testing
+
+---
+
+## 👩‍💻 Developer
+
+**Akshara Erramshetti**
 
 
-Project Screenshots
+- GitHub: [@akshara-git-code](https://github.com/akshara-git-code)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/akshara-erramshetti-171a8a355/)
 
-Homepage
-![ShopEase Homepage](screenshots/homepage.png)
+---
 
-Shopping Cart
-![Shopping Cart](screenshots/cart.png)
+⭐ If you like this project, consider giving it a star!
 
-Admin Login
-![Admin Login](screenshots/admin-login.png)
-
-Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
+*Built with passion, curiosity and a commitment to continuous learning.*
