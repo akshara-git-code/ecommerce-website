@@ -142,7 +142,7 @@ function createProductCard(product, isWishlist = false) {
   );
 
   const imageHTML = product.image
-    ? `<img src="${escapeHTML(product.image)}" alt="${escapeHTML(product.name)}" loading="lazy">`
+    ? `<img src="${escapeHTML(product.image)}" alt="${escapeHTML(product.name)}">`
     : `<div class="product-image-placeholder">Image unavailable</div>`;
 
   return `
