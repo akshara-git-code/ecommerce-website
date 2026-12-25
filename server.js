@@ -10,8 +10,8 @@ const path = require("path");
 const app = express();
 const PORT = 3000;
 
-const productsFile = path.join(__dirname, "data", "products.json");
-const ordersFile = path.join(__dirname, "data", "orders.json");
+const productsFile = path.join(__dirname, "products.json");
+const ordersFile = path.join(__dirname, "orders.json");
 
 if (!process.env.ADMIN_USERNAME || !process.env.ADMIN_PASSWORD || !process.env.SESSION_SECRET) {
     console.error("Missing ADMIN_USERNAME, ADMIN_PASSWORD or SESSION_SECRET in .env");
