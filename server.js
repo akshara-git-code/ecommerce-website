@@ -8,7 +8,7 @@ const fs = require("fs");
 const path = require("path");
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 const productsFile = path.join(__dirname, "products.json");
 const ordersFile = path.join(__dirname, "orders.json");
