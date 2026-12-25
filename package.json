@@ -1,13 +1,19 @@
 {
   "name": "ecommerce-website",
   "version": "1.0.0",
-  "description": "",
-  "main": "script.js",
+  "description": "A full-stack e-commerce application built with HTML, CSS, JavaScript, Node.js and Express.",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "ecommerce",
+    "nodejs",
+    "express",
+    "javascript",
+    "shopping-cart"
+  ],
+  "author": "Akshara Erramshetti",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
